@@ -1,6 +1,6 @@
 # Overview
 
-[[/images/app-overview.svg.svg|ALT TEXT]]
+[[/images/app-overview.svg|ALT TEXT]]
 
 # SignUp
 
