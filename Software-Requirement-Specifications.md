@@ -1,6 +1,6 @@
 # Overview
 
-[[/images/signup-workflow.png|ALT TEXT]]
+[[/images/app-overview.png|ALT TEXT]]
 
 # SignUp
 
