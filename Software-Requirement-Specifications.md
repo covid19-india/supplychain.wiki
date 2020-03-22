@@ -37,6 +37,14 @@ A. The following searchable lists should be created:
 2. The doctor or volunteer can rate the philanthropist
 3. The doctor, volunteer, and philanthropist can rate the volunteer
 
-
+# Dashboards
+1. A map-based dashboard which can list:
+ a. Suppliers with Inventory (Green, Orange, Red)
+ b. Requirements with Green, Orange, Red based on the urgency aka date required by.
+2. India dashboard listing
+ a. Ventilators required vs available 
+ b. PPE required vs available
+ c. State-wise RFP open vs fulfilled
+ d. Demand Vs Supply Graph for a equipment required
 
 
