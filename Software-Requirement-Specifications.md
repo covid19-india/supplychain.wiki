@@ -14,7 +14,7 @@ A. The following searchable lists should be created:
 
 # Work Flows
 
-A. REQUEST/RFP
+## A. REQUEST/RFP
 
 1. The doctor can create an RFP/Requirement and post it
 2. The suppliers can acknowledge it voluntarily.
@@ -22,7 +22,7 @@ A. REQUEST/RFP
 4. The doctor can select the right proposal and post it for crowdfunding
 5. The volunteers help to get vendors to reply, negotiate and get the best deal
 
-B CROWDFUNDING
+## B CROWDFUNDING
 
 1. Once the Doctor request is floated the RFP can be made public
 2. The philanthropist or group of them can sponsor the Request. The same is auto promoted on twitter and Facebook to encourage more participation
@@ -31,7 +31,7 @@ B CROWDFUNDING
 5. The vendor can also update the status online
 6. The doctor or the volunteer marks the supply completed once he receives the material.
 
-C. RATE THEM
+## C. RATE THEM
 
 1. The doctor or volunteer can rate the supplier
 2. The doctor or volunteer can rate the philanthropist
