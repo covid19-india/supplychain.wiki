@@ -1,7 +1,6 @@
 # Overview
 
-[[/images/app-overview.png|ALT TEXT]]
-
+![](images/app-overview.png)
 # SignUp
 
 Doctors, Suppliers, Philanthropists, and Volunteers can signup using their social media accounts LinkedIn, Twitter or Facebook. This will help the volunteers to validate the suppliers easily.
