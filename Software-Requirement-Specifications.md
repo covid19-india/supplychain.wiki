@@ -1,5 +1,5 @@
 
-[[/images/app-overview.svg|ALT TEXT]]
+[[/images/app-overview.png|ALT TEXT]]
 
 # SignUp
 
