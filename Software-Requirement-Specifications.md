@@ -2,7 +2,7 @@
 
 Doctors, Suppliers, Philanthropists, and Volunteers can signup using their social media accounts LinkedIn, Twitter or Facebook. This will help the volunteers to validate the suppliers easily.
 
-![signup](https://drive.google.com/file/d/1UIoxl52SEt8wHkVugTG1V6nwC1ESqAu5)
+![signup](https://drive.google.com/file/d/1UIoxl52SEt8wHkVugTG1V6nwC1ESqAu5/view?usp=sharing)
 
 # Listings
 
