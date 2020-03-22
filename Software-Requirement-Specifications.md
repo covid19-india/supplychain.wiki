@@ -1,5 +1,7 @@
 # Overview
 
+This opensource project is to empower the doctors at the frontline to discover where excess resources like masks, ventilators, etc. are available. Order them without the complex ordering processes and crowdfund them. This can help them resolve supply chain issues with speed and visibility.
+
 [[/images/app-overview.svg|ALT TEXT]]
 
 # SignUp
