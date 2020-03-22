@@ -6,7 +6,7 @@ This opensource project is to empower the doctors at the frontline to discover w
 
 # SignUp
 
-Doctors, Suppliers, Philanthropists, and Volunteers can signup using their social media accounts LinkedIn, Twitter or Facebook. This will help the volunteers to validate the suppliers easily.
+Doctors, Suppliers, Philanthropists, and Volunteers can signup using their social media accounts LinkedIn, Twitter or Facebook. This will help the volunteers to validate the different users easily.
 
 [[/images/signup-workflow.png|ALT TEXT]]
 
